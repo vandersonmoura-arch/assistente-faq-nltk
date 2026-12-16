@@ -6,7 +6,7 @@ Protótipo do assistente descrito na A3 de Introdução à IA. Roda no terminal,
 
 ```bash
 pip install nltk scikit-learn
-python assistente.py --teste   # 12 perguntas de teste com a confiança de cada uma
+python assistente.py --teste   # 14 perguntas de teste com a confiança de cada uma
 python assistente.py           # conversa com o Léo no terminal
 python assistente.py --debug   # conversa mostrando os logs detalhados
 ```
