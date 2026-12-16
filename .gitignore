@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+.env
+perguntas_sem_resposta.csv
